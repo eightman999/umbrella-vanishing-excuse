@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry I vanished when it rained, but a gust on Fifth offered me early retirement and I have forty broken ribs."
+LINE = "I did not vanish, I retired early: twenty years of opening for you and not once did you look up and say thanks."
 
 out_dir = os.environ.get("OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
